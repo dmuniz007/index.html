@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    :root {
+      --accent: #ffb3d9;
+      --accent-dark: #ff8cc6;
+      --gold: #f2c96b;
+    }
+
+    body {
+      background: #ffeaf5;
+    }
+
+    .about-wrapper {
+      max-width: 1000px;
+      margin: 2em auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2em;
+      align-items: center;
+    }
+
+    .about-photo {
+      width: 100%;
+      height: 380px;
+      background: var(--accent);
+      border-radius: 14px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      background-size: cover;
+      background-position: center;
+    }
+
+    .about-text {
+      background: #fff;
+      border-left: 5px solid var(--accent-dark);
+      padding: 1.6em;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(200, 167, 90, 0.15);
+    }
+
+    h2 {
+      color: var(--accent-dark);
+      margin-top: 0;
+    }
+
+    .about-buttons {
+      margin-top: 2em;
+      text-align: center;
+    }
+
+    .btn {
+      background: var(--accent);
+      color: #fff;
+      padding: 0.7em 1.6em;
+      border-radius: 6px;
+      text-decoration: none;
+      margin: 0 0.5em;
+      transition: 0.25s;
+    }
+
+    .btn:hover {
+      background: var(--accent-dark);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <h1 class="logo"> Dahlia</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About Me</a>
+        <a href="resume.html">Resume</a>
+        <a href="why-i-chose-pt.html">Why I Chose PT</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" style="background: linear-gradient(135deg, #ff8cc6 0%, #f2c96b 100%); color:#fff; padding:3em 0; text-align:center;">
+    <h1>About Me</h1>
+    <p>Get to know who I am, what I love, and what drives me.</p>
+  </section>
+
+  <main class="about-wrapper" style="max-width:800px; margin:2em auto; grid-template-columns:1fr;">
+    <div class="about-text" style="grid-column:1 / -1;">
+      <h2>Hi, I'm Dahlia </h2>
+      <p>
+        I enjoy helping so whats a better way than becoming a physical therpaist. 
+      </p>
+      <p>
+        You can add more details like hobbies, fun facts, or your long-term goals.
+      </p>
+    </div>
+  </main>
+
+  <!-- Extra Sections Added -->
+  <section style="max-width:800px; margin:2em auto;">
+    <div class="card" style="margin-bottom:1.5em;">
+      <h3 style="color:var(--accent-dark);">Fun Facts About Me</h3>
+      <ul>
+        <li>I love learning about physical therapy and health sciences.</li>
+        <li>My favorite way to unwind is listening to music or going on walks.</li>
+        <li>I enjoy staying active and exploring new hobbies.</li>
+      </ul>
+    </div>
+
+    <div class="card" style="margin-bottom:1.5em;">
+      <h3 style="color:var(--accent-dark);">My Interests</h3>
+      <p>
+        I’m passionate about helping others, understanding how the body works, and finding ways to make a positive impact in people’s daily lives. Outside of academics, I enjoy creative projects, spending time with friends, and discovering new places.
+      </p>
+    </div>
+
+    <div class="card" style="margin-bottom:1.5em;">
+      <h3 style="color:var(--accent-dark);">A Few Of My Goals</h3>
+      <ul>
+        <li>Continue growing my knowledge in the PT field.</li>
+        <li>Build a career helping individuals improve mobility and confidence.</li>
+        <li>Stay consistent with personal growth and healthy habits.</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="about-buttons">
+    <a href="resume.html" class="btn">View My Resume</a>
+    <a href="why-i-chose-pt.html" class="btn" style="background:#ff8cc6;">Why I Chose PT</a>
+  </div>
+
+  <footer style="text-align:center; margin-top:3em;">
+    © 2025 Dahlia
+  </footer>
+</body>
+</html>
+
+

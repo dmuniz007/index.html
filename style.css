@@ -1,0 +1,320 @@
+/* Reset & base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  color: #333;
+  background: #fff;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Header + nav */
+header {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  z-index: 10;
+}
+header .nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1em;
+  display: flex;
+  align-items: center;
+  justify-space-between: space-between;
+}
+header nav a {
+  margin: 0 15px;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+header nav a.active {
+  border-bottom: 2px solid #000;
+  padding-bottom: 0.2em;
+  /* Logo Styles */
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.1;
+}
+
+.logo-main {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #005837; /* Slippery Rock green */
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.logo-sub {
+  font-size: 0.9rem;
+  color: #0e7c56; /* lighter green for contrast */
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+}
+
+/* Hero section for Home */
+.hero {
+  width: 100%;
+  height: 60vh;
+  background: url('hero-image.jpg') center/cover no-repeat;
+  display: flex;
+  align-center: center;
+  justify-center: center;
+  color: #fff;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+.hero h1 {
+  font-size: 3rem;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+}
+
+/* Section containers */
+.container {
+  max-width: 1200px;
+  margin: 2em auto;
+  padding: 0 1em;
+}
+.section-intro {
+  text-align: center;
+}
+.section-intro p {
+  margin-top: 1em;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #666;
+}
+
+/* About Me page image + text */
+.about-profile {
+  display: flex;
+  flex-wrap: wrap;
+  align-center: center;
+}
+.about-profile img {
+  flex: 1 1 300px;
+  max-width: 400px;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+.about-profile .about-text {
+  flex: 2 1 400px;
+  padding: 1em;
+}
+.about-profile .about-text h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5em;
+}
+.about-profile .about-text p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Resume — grid layout */
+.resume-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2em;
+}
+.resume-card {
+  background: #f9f9f9;
+  padding: 1.5em;
+  border-radius: 8px;
+}
+.resume-card h3 {
+  margin-bottom: 0.5em;
+  font-size: 1.3rem;
+}
+.resume-card ul {
+  list-style: none;
+  padding: 0;
+}
+.resume-card ul li {
+  margin-0.6em 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1.5em 0;
+  background: #fff;
+  border-top: 1px solid #eee;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Why I Chose PT | [Your Name]</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Soft Evry Jewels–style colors: blush pink + gold accents */
+    :root {
+      --accent: #ffb3d9; /* blush pink */
+      --accent-dark: #ff8cc6;
+      --gold: #f2c96b;
+    }
+
+    h2, h3 {
+      color: var(--accent-dark);
+    }
+
+    .card {
+      border-left: 4px solid var(--accent);
+      padding-left: 1em;
+      background: #fff7fb;
+      border-radius: 10px;
+      padding: 1.2em;
+    }
+
+    .btn {
+      background: var(--accent);
+      color: #fff;
+      padding: 0.6em 1.4em;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: 0.25s;
+    }
+
+    .btn:hover {
+      background: var(--accent-dark);
+    }
+
+    header {
+      border-bottom: 3px solid var(--accent);
+    }
+
+    nav a.active {
+      color: var(--accent-dark);
+      font-weight: bold;
+    }
+      /* Add a soft gradient hero background */
+    .hero {
+      background: linear-gradient(135deg, #ff8cc6 0%, #f2c96b 100%);
+      color: #fff;
+    }
+
+    /* Add color to the page background */
+    body {
+      background: #ffeaf5; /* very light blush wash */
+    }
+
+    /* Add soft gold shadow to cards */
+    .card {
+      box-shadow: 0 4px 10px rgba(200, 167, 90, 0.15);
+    }
+
+    /* Add hover color to nav links */
+    nav a:hover {
+      color: var(--gold);
+    }
+  </style>
+</head>
+<body>
+  <!-- Header / Nav (matches main site) -->
+  <header>
+    <div class="nav-inner">
+      <h1 class="logo">[Your Name]</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="resume.html">Resume</a>
+        <a href="why-i-chose-pt.html" class="active">Why I Chose PT</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" style="min-height:38vh; display:flex; align-items:center; justify-content:center;">
+    <div class="hero-content" style="background:rgba(0,0,0,0.35); padding:1.6em; border-radius:8px; text-align:center;">
+      <h2 style="color:#fff; margin:0 0 0.4em 0;">Why I Chose Physical Therapy</h2>
+      <p style="color:#fff; margin:0;">A personal look at the moments and values that led me here.</p>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <main class="container" style="text-align:left;">
+    <article class="why-section" style="max-width:900px; margin:2em auto;">
+
+      <section class="card" style="margin-bottom:1.6em;">
+        <h3>My Motivation</h3>
+        <p>
+          I was first drawn to physical therapy because of a personal experience where [short personal anecdote — e.g. a family member or your own recovery].
+          Seeing the impact that skilled, compassionate care had on recovery sparked a desire to help others regain independence and confidence.
+        </p>
+      </section>
+
+      <section class="card" style="margin-bottom:1.6em;">
+        <h3>What I Love About PT</h3>
+        <ul>
+          <li><strong>Hands-on problem solving:</strong> I enjoy assessing movement, identifying barriers, and designing practical solutions people can use every day.</li>
+          <li><strong>Relationship-driven care:</strong> Building trust with patients and seeing measurable progress is incredibly rewarding.</li>
+          <li><strong>Continuous learning:</strong> The field blends anatomy, biomechanics, and communication — there’s always something new to learn and apply.</li>
+        </ul>
+      </section>
+
+      <section class="card" style="margin-bottom:1.6em;">
+        <h3>Key Moments in My Journey</h3>
+        <ol>
+          <li><strong>[Year]</strong> — Volunteered/observed at [clinic/hospital], experienced firsthand the patient impact.</li>
+          <li><strong>[Year]</strong> — Completed a shadowing experience with a PT who specialized in [area].</li>
+          <li><strong>[Year]</strong> — Began coursework at [school/program] focused on [relevant class or topic].</li>
+        </ol>
+      </section>
+
+      <section class="card" style="margin-bottom:1.6em;">
+        <h3>My Goals as a Future Physical Therapist</h3>
+        <p>
+          Short term: finish my education and obtain clinical experience in [area of interest].<br>
+          Long term: specialize in [specialty, e.g. orthopedics, pediatrics, sports], contribute to community health, and mentor students entering the field.
+        </p>
+      </section>
+
+      <section class="card" style="margin-bottom:1.6em;">
+        <h3>How I Work With Patients</h3>
+        <p>
+          My approach focuses on clear communication, measurable goals, and empowering patients with tools they can consistently use outside the clinic. I combine assessment-driven treatment with education and progress tracking.
+        </p>
+      </section>
+
+      <section class="card" style="margin-bottom:2em;">
+        <h3>Quote I Live By</h3>
+        <blockquote style="margin:0; padding-left:1em; border-left:3px solid #eee; color:#555;">“Small steps every day lead to big changes over time.”</blockquote>
+      </section>
+
+      <section style="text-align:center;">
+        <a href="resume.html" class="btn">See my resume</a>
+        <a href="index.html" class="btn" style="background:#444; margin-left:0.8em;">Back to Home</a>
+      </section>
+
+    </article>
+  </main>
+
+  <footer>
+    <p style="text-align:center;">© 2025 [Your Name]</p>
+  </footer>
+</body>
+</html>
